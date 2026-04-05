@@ -2,12 +2,15 @@ import React from "react";
 
 const app = () => {
   return (
-    <div>
+    // <React.Fragment>
+    //   <h1>Netflix Series</h1>
+    // </React.Fragment>
+    <>
       <NetflixSeries />
       <NetflixSeries />
       <NetflixSeries />
       <NetflixSeries />
-    </div>
+    </>
   );
 };
 
